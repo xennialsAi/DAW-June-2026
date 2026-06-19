@@ -1,0 +1,6 @@
+{
+  "name": "Digital Audio Workstation",
+  "description": "A powerful multi-track web-based Digital Audio Workstation (DAW) inspired by Ardour, featuring synthesis engines, multi-track timeline, step sequencer, master mixer, and live canvas-based oscilloscope and spectrum visualizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
